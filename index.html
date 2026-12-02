@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JR.WAVE — TikTok Live &amp; Creator Agency</title>
+<meta name="description" content="JR.WAVE는 틱톡 라이브 크리에이터를 발굴하고 방송·콘텐츠·정산·글로벌 확장까지 설계하는 크리에이터 에이전시입니다. Join. Rise.">
+<meta name="theme-color" content="#05050a">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="JR.WAVE — We Make Waves.">
+<meta property="og:description" content="TikTok Live & Creator Agency. 기획·송출·정산·글로벌 확장까지.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/jr-symbol-square.png">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "JR.WAVE",
+  "alternateName": "제이알웨이브",
+  "description": "TikTok Live & Creator Agency — creator scouting, live production, settlement and global distribution.",
+  "slogan": "We make waves.",
+  "email": "hello@jrwave.agency",
+  "address": { "@type": "PostalAddress", "addressLocality": "Seoul", "addressCountry": "KR" }
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main"><span data-lang-ko>본문으로 건너뛰기</span><span data-lang-en>Skip to content</span></a>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="JR.WAVE — home">
+      <img class="brand-mark" src="assets/jr-symbol.webp" alt="" width="1124" height="777">
+      <span class="brand-type">JR<span class="dot">.</span>WAVE</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#about" data-nav>ABOUT</a>
+      <a href="#creators" data-nav>CREATORS</a>
+      <a href="#simulator" data-nav>SIMULATOR</a>
+      <a href="#apply" data-nav>APPLY</a>
+      <div class="menu-foot">
+        <a href="mailto:hello@jrwave.agency">hello@jrwave.agency</a>
+        <span data-lang-ko>서울 성동구 성수 · 평일 10:00–19:00</span>
+        <span data-lang-en>Seongsu, Seoul · Weekdays 10:00–19:00 KST</span>
+      </div>
+    </nav>
+
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" id="langKo" aria-pressed="true">KO</button>
+        <button type="button" id="langEn" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn-primary btn-sm" href="#apply">
+        <span data-lang-ko>지원하기</span><span data-lang-en>Apply</span>
+      </a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <div class="wrap hero-inner">
+    <p class="hero-eyebrow reveal">
+      <i class="live-dot" aria-hidden="true"></i>
+      <span data-lang-ko>서울 → 글로벌 · 틱톡 라이브 에이전시</span>
+      <span data-lang-en>Seoul → Global · TikTok Live Agency</span>
+    </p>
+
+    <h1 class="hero-title">
+      <span class="line" aria-label="We make"><span class="word" data-split>WE</span> <span class="word" data-split>MAKE</span></span>
+      <span class="line"><span class="word grad glitch" data-text="WAVES.">WAVES.</span></span>
+    </h1>
+
+    <p class="hero-sub reveal" style="--d:.55s">
+      <span data-lang-ko>알고리즘을 쫓지 않습니다. <strong>파도를 만듭니다.</strong> 발굴부터 송출·정산·글로벌 확장까지 — 당신은 방송에만 집중하세요.</span>
+      <span data-lang-en>We don't chase the algorithm. <strong>We make waves.</strong> From scouting to production, settlement and global expansion — you just go live.</span>
+    </p>
+
+    <div class="hero-cta reveal" style="--d:.7s">
+      <a class="btn btn-primary" href="#apply" data-magnetic>
+        <span data-lang-ko>크리에이터 지원하기</span><span data-lang-en>Become a creator</span>
+        <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="btn btn-ghost" href="#simulator" data-magnetic>
+        <span data-lang-ko>수익 시뮬레이터</span><span data-lang-en>Revenue simulator</span>
+      </a>
+    </div>
+
+    <div class="hero-meta reveal" style="--d:.85s">
+      <span><b>LIVE NOW</b> <span data-lang-ko>32개 채널</span><span data-lang-en>32 channels</span></span>
+      <span class="sep" aria-hidden="true"></span>
+      <span><b data-lang-ko>이번 달 신규</b><b data-lang-en>New this month</b> <span data-lang-ko>크리에이터 12명</span><span data-lang-en>12 creators</span></span>
+      <span class="sep" aria-hidden="true"></span>
+      <span><b data-lang-ko>에이전시 수수료</b><b data-lang-en>Agency fee</b> 10%</span>
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true">
+    <i></i> SCROLL TO RIDE
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <div class="marquee-set">
+      <span class="marquee-item">LIVE COMMERCE <span class="star">✦</span></span>
+      <span class="marquee-item outline">CREATOR MANAGEMENT <span class="star">✦</span></span>
+      <span class="marquee-item">BRAND CAMPAIGN <span class="star">✦</span></span>
+      <span class="marquee-item outline">GLOBAL DISTRIBUTION <span class="star">✦</span></span>
+      <span class="marquee-item">AI CLIPPING <span class="star">✦</span></span>
+      <span class="marquee-item outline">TALENT SCOUTING <span class="star">✦</span></span>
+    </div>
+  </div>
+</div>
+
+<!-- ================= STATS ================= -->
+<section class="stats-band" aria-label="JR.WAVE in numbers">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat reveal">
+        <div class="stat-num"><span data-count="1240000000" data-fmt="views">0</span><span class="unit" data-lang-ko>뷰</span></div>
+        <div class="stat-label"><span data-lang-ko>누적 라이브 조회수</span><span data-lang-en>Total live views</span></div>
+      </div>
+      <div class="stat reveal" style="--d:.08s">
+        <div class="stat-num"><span data-count="128" data-fmt="plain">0</span><span class="unit" data-lang-ko>명</span></div>
+        <div class="stat-label"><span data-lang-ko>소속 크리에이터</span><span data-lang-en>Signed creators</span></div>
+      </div>
+      <div class="stat reveal" style="--d:.16s">
+        <div class="stat-num"><span data-count="3800000000" data-fmt="money">0</span></div>
+        <div class="stat-label"><span data-lang-ko>월 정산 규모</span><span data-lang-en>Monthly payouts</span></div>
+      </div>
+      <div class="stat reveal" style="--d:.24s">
+        <div class="stat-num"><span data-count="24" data-fmt="plain">0</span><span class="unit" data-lang-ko>개국</span></div>
+        <div class="stat-label"><span data-lang-ko>진출 국가</span><span data-lang-en>Markets</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section section-glow" id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-label reveal">01 — WHY JR</p>
+      <h2 class="sec-title reveal" style="--d:.06s">
+        <span data-lang-ko>크리에이터가 돈이 되는 구조를,<br><span class="grad-text">처음부터 같이</span> 짭니다.</span>
+        <span data-lang-en>We build the business<br>around you, <span class="grad-text">from day one.</span></span>
+      </h2>
+      <p class="sec-desc reveal" style="--d:.12s">
+        <span data-lang-ko>라이브는 재능만으로 굴러가지 않습니다. 송출 세팅, 클립, 정산, 브랜드 — 귀찮은 건 저희가, 카메라 앞은 당신이.</span>
+        <span data-lang-en>Live doesn't run on talent alone. Production, clips, payouts, brands — we take the boring half, you take the camera.</span>
+      </p>
+    </div>
+
+    <div class="about-grid">
+      <article class="card reveal" data-tilt>
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.5" y="6" width="19" height="13" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M2.5 10h19" stroke="currentColor" stroke-width="1.5"/><circle cx="17" cy="15" r="1.6" fill="currentColor"/></svg>
+        </div>
+        <h3><span data-lang-ko>투명한 정산</span><span data-lang-en>Transparent payouts</span></h3>
+        <p>
+          <span data-lang-ko>수수료 10%, 2주 단위 정산, 실시간 대시보드. 숨은 비용 없이 다이아 → 현금 흐름을 그대로 보여드립니다.</span>
+          <span data-lang-en>10% flat fee, payouts every two weeks, a live dashboard. No hidden cuts — you see every diamond turn into cash.</span>
+        </p>
+        <div class="card-foot">
+          <span class="card-metric">10%</span>
+          <span class="card-tag"><span data-lang-ko>수수료</span><span data-lang-en>flat fee</span></span>
+        </div>
+      </article>
+
+      <article class="card reveal" data-tilt style="--d:.08s">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v3M4.5 6.5l2 2M19.5 6.5l-2 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect x="6" y="9" width="12" height="8" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M9 20h6M12 17v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3><span data-lang-ko>방송 세팅 올인</span><span data-lang-en>Studio, fully set</span></h3>
+        <p>
+          <span data-lang-ko>성수 스튜디오, 조명·오디오·송출 장비, 1:1 방송 코칭. 첫 방송부터 프로 화면으로 시작합니다.</span>
+          <span data-lang-en>Our Seongsu studios, lights, audio, encoding gear and 1:1 coaching. You start looking pro from the very first stream.</span>
+        </p>
+        <div class="card-foot">
+          <span class="card-metric">03</span>
+          <span class="card-tag"><span data-lang-ko>전용 스튜디오</span><span data-lang-en>studios</span></span>
+        </div>
+      </article>
+
+      <article class="card reveal" data-tilt style="--d:.16s">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.8l1.9 5.3L19 10l-5.1 1.9L12 17.2l-1.9-5.3L5 10l5.1-1.9L12 2.8Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M18.5 15.5l.9 2.4 2.4.9-2.4.9-.9 2.4-.9-2.4-2.4-.9 2.4-.9.9-2.4Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+        </div>
+        <h3><span data-lang-ko>알고리즘 &amp; AI</span><span data-lang-en>Algorithm &amp; AI</span></h3>
+        <p>
+          <span data-lang-ko>라이브 클립 자동 컷, 트렌드 사운드 매칭, AI 자막·번역. 한 번의 방송을 24시간 돌아가는 콘텐츠로 바꿉니다.</span>
+          <span data-lang-en>Auto-clipped highlights, trend-sound matching, AI captions and translation. One stream becomes 24 hours of content.</span>
+        </p>
+        <div class="card-foot">
+          <span class="card-metric">24H</span>
+          <span class="card-tag"><span data-lang-ko>클립 업로드</span><span data-lang-en>clip turnaround</span></span>
+        </div>
+      </article>
+
+      <article class="card reveal" data-tilt style="--d:.24s">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.2" stroke="currentColor" stroke-width="1.4"/><path d="M2.8 12h18.4M12 2.8c2.6 2.6 3.9 5.9 3.9 9.2s-1.3 6.6-3.9 9.2c-2.6-2.6-3.9-5.9-3.9-9.2S9.4 5.4 12 2.8Z" stroke="currentColor" stroke-width="1.3"/></svg>
+        </div>
+        <h3><span data-lang-ko>글로벌 확장</span><span data-lang-en>Go global</span></h3>
+        <p>
+          <span data-lang-ko>일본·동남아·북미 동시 송출, 다국어 커머스, 현지 브랜드 커넥션. 국경은 알고리즘이 넘습니다.</span>
+          <span data-lang-en>Simulcast to Japan, SEA and North America, multilingual commerce and local brand connections. The algorithm crosses borders.</span>
+        </p>
+        <div class="card-foot">
+          <span class="card-metric">24</span>
+          <span class="card-tag"><span data-lang-ko>개국 송출</span><span data-lang-en>markets live</span></span>
+        </div>
+      </article>
+    </div>
+
+    <p class="manifesto reveal">
+      <span data-lang-ko>“알고리즘은 빌려 쓰는 것이고, <em>팬덤은 우리가 만드는 것</em>입니다.”</span>
+      <span data-lang-en>“The algorithm is rented. <em>The fandom is ours to build.</em>”</span>
+    </p>
+  </div>
+</section>
+
+<!-- ================= CREATORS ================= -->
+<section class="section section-alt" id="creators">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-label reveal">02 — CREATORS</p>
+      <h2 class="sec-title reveal" style="--d:.06s">
+        <span data-lang-ko>지금, 가장 뜨거운 <span class="grad-text">파도</span>.</span>
+        <span data-lang-en>The hottest <span class="grad-text">waves</span>, right now.</span>
+      </h2>
+      <p class="sec-desc reveal" style="--d:.12s">
+        <span data-lang-ko>뷰티부터 게임, 라이브 커머스까지. JR.WAVE와 함께 카테고리 1위를 만든 크리에이터들.</span>
+        <span data-lang-en>Beauty, gaming, live commerce — creators who took the #1 spot with JR.WAVE.</span>
+      </p>
+    </div>
+
+    <div class="creator-grid">
+      <article class="creator reveal" data-tilt>
+        <img src="assets/creator-1.jpg" alt="Live creator YUNA in a neon-lit studio" loading="lazy" width="820" height="1093">
+        <div class="creator-top">
+          <span class="badge-live"><i></i>LIVE</span>
+          <span class="creator-cat"><span data-lang-ko>뷰티 · 커머스</span><span data-lang-en>Beauty · Commerce</span></span>
+        </div>
+        <div class="creator-body">
+          <h3 class="creator-name">YUNA</h3>
+          <div class="creator-handle">@yuna.live</div>
+          <div class="creator-stats">
+            <div><b>2.1M</b><span data-lang-ko>팔로워</span><span data-lang-en>followers</span></div>
+            <div><b>42K</b><span data-lang-ko>최고 동시</span><span data-lang-en>peak live</span></div>
+            <div><b>6<span data-lang-ko>일</span><span data-lang-en>d</span></b><span data-lang-ko>주간 방송</span><span data-lang-en>per week</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="creator reveal" data-tilt style="--d:.08s">
+        <img src="assets/creator-2.jpg" alt="Live commerce host DOHYUN presenting a skincare product" loading="lazy" width="820" height="1093">
+        <div class="creator-top">
+          <span class="badge-live"><i></i>LIVE</span>
+          <span class="creator-cat"><span data-lang-ko>그루밍 · 커머스</span><span data-lang-en>Grooming · Commerce</span></span>
+        </div>
+        <div class="creator-body">
+          <h3 class="creator-name">DOHYUN</h3>
+          <div class="creator-handle">@dohyun.host</div>
+          <div class="creator-stats">
+            <div><b>870K</b><span data-lang-ko>팔로워</span><span data-lang-en>followers</span></div>
+            <div><b>29K</b><span data-lang-ko>최고 동시</span><span data-lang-en>peak live</span></div>
+            <div><b>5<span data-lang-ko>일</span><span data-lang-en>d</span></b><span data-lang-ko>주간 방송</span><span data-lang-en>per week</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="creator reveal" data-tilt style="--d:.16s">
+        <img src="assets/creator-3.jpg" alt="Duo creators MIDNIGHT streaming in a neon gaming studio" loading="lazy" width="820" height="1093">
+        <div class="creator-top">
+          <span class="badge-live"><i></i>LIVE</span>
+          <span class="creator-cat"><span data-lang-ko>게임 · 토크</span><span data-lang-en>Gaming · Talk</span></span>
+        </div>
+        <div class="creator-body">
+          <h3 class="creator-name">MIDNIGHT</h3>
+          <div class="creator-handle">@duo.midnight</div>
+          <div class="creator-stats">
+            <div><b>1.3M</b><span data-lang-ko>팔로워</span><span data-lang-en>followers</span></div>
+            <div><b>51K</b><span data-lang-ko>최고 동시</span><span data-lang-en>peak live</span></div>
+            <div><b>4<span data-lang-ko>일</span><span data-lang-en>d</span></b><span data-lang-ko>주간 방송</span><span data-lang-en>per week</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="creator creator-more reveal" style="--d:.24s">
+        <div class="plus" aria-hidden="true">+</div>
+        <div>
+          <h3><span data-lang-ko>다음 파도는<br>당신일지도.</span><span data-lang-en>The next wave<br>could be you.</span></h3>
+          <p><span data-lang-ko>팔로워 0명에서 시작해도 됩니다. 첫 라이브부터 함께 설계합니다.</span><span data-lang-en>Start from zero followers. We design it with you from the first stream.</span></p>
+          <a class="linkline" href="#apply">
+            <span data-lang-ko>지원서 작성하기</span><span data-lang-en>Start your application</span>
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SIMULATOR ================= -->
+<section class="section" id="simulator">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-label reveal">03 — SIMULATOR</p>
+      <h2 class="sec-title reveal" style="--d:.06s">
+        <span data-lang-ko>당신의 파도는, <span class="grad-text">얼마짜리</span>일까.</span>
+        <span data-lang-en>What is your wave <span class="grad-text">worth?</span></span>
+      </h2>
+      <p class="sec-desc reveal" style="--d:.12s">
+        <span data-lang-ko>슬라이더를 움직여 예상 월 수익을 확인해 보세요. JR.WAVE 소속 크리에이터 평균 데이터를 기반으로 계산합니다.</span>
+        <span data-lang-en>Move the sliders to estimate your monthly income, modelled on JR.WAVE creator averages.</span>
+      </p>
+    </div>
+
+    <div class="sim">
+      <div class="sim-controls reveal">
+        <div class="sim-control">
+          <div class="sim-control-head">
+            <label for="hours"><span data-lang-ko>하루 방송 시간</span><span data-lang-en>Stream hours / day</span></label>
+            <span class="sim-value"><span id="hoursVal">4</span><small><span data-lang-ko>시간</span><span data-lang-en>h</span></small></span>
+          </div>
+          <input type="range" id="hours" min="1" max="12" step="1" value="4" aria-describedby="simNote">
+          <div class="sim-scale"><span>1h</span><span>6h</span><span>12h</span></div>
+        </div>
+
+        <div class="sim-control">
+          <div class="sim-control-head">
+            <label for="followers"><span data-lang-ko>팔로워 수</span><span data-lang-en>Followers</span></label>
+            <span class="sim-value" id="followersVal">100K</span>
+          </div>
+          <input type="range" id="followers" min="0" max="100" step="0.5" value="60.5" aria-describedby="simNote">
+          <div class="sim-scale"><span>1K</span><span>45K</span><span>2M</span></div>
+        </div>
+
+        <div class="sim-control">
+          <div class="sim-control-head">
+            <label for="diamonds"><span data-lang-ko>시간당 받는 다이아</span><span data-lang-en>Diamonds / hour</span></label>
+            <span class="sim-value" id="diamondsVal">3,000</span>
+          </div>
+          <input type="range" id="diamonds" min="300" max="20000" step="100" value="3000" aria-describedby="simNote">
+          <div class="sim-scale"><span>300</span><span>10K</span><span>20K</span></div>
+        </div>
+
+        <p class="sim-note" id="simNote">
+          <span data-lang-ko>* 월 26일 방송, 다이아 1개 = 6.5원, 에이전시 수수료 10% 기준의 추정치입니다. 실제 수익은 콘텐츠·지역·정책에 따라 달라집니다.</span>
+          <span data-lang-en>* Estimate based on 26 streaming days/month, ₩6.5 per diamond and a 10% agency fee. Actual income varies by content, region and policy.</span>
+        </p>
+      </div>
+
+      <div class="sim-result reveal" style="--d:.1s">
+        <div class="sim-kicker"><span data-lang-ko>예상 월 실수령액</span><span data-lang-en>Estimated monthly take-home</span></div>
+        <div class="sim-total"><span class="sim-cur" aria-hidden="true">₩</span><span id="simTotal">0</span></div>
+        <div class="sim-total-sub">
+          <span data-lang-ko>세전 총수익 <b id="simGross">₩0</b> · JR 수수료 <b id="simFee">₩0</b></span>
+          <span data-lang-en>Gross <b id="simGrossEn">₩0</b> · JR fee <b id="simFeeEn">₩0</b></span>
+        </div>
+
+        <div class="sim-bars">
+          <div class="sim-bar-row">
+            <span class="k"><span data-lang-ko>라이브 선물</span><span data-lang-en>Live gifts</span></span>
+            <span class="v" id="barGiftVal">₩0</span>
+            <span class="track"><i class="fill gift" id="barGift"></i></span>
+          </div>
+          <div class="sim-bar-row">
+            <span class="k"><span data-lang-ko>브랜드 · 커머스</span><span data-lang-en>Brand · Commerce</span></span>
+            <span class="v" id="barBrandVal">₩0</span>
+            <span class="track"><i class="fill brand" id="barBrand"></i></span>
+          </div>
+        </div>
+
+        <div class="sim-extra">
+          <span>AI CLIPPING</span>
+          <span>MULTI-LANGUAGE</span>
+          <span>BRAND MATCHING</span>
+        </div>
+
+        <div class="sim-mini">
+          <div><b id="miniViewers">0</b><span data-lang-ko>예상 동시 시청자</span><span data-lang-en>avg concurrents</span></div>
+          <div><b id="miniHours">0</b><span data-lang-ko>월 방송 시간</span><span data-lang-en>hours / month</span></div>
+          <div><b id="miniHourly">₩0</b><span data-lang-ko>시간당 평균</span><span data-lang-en>per hour</span></div>
+        </div>
+
+        <div class="sim-cta">
+          <a class="btn btn-primary" href="#apply">
+            <span data-lang-ko>이 수익, 진짜로 만들어보기</span><span data-lang-en>Make this real</span>
+            <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= APPLY ================= -->
+<section class="section section-alt section-glow" id="apply">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-label reveal">04 — APPLY</p>
+      <h2 class="sec-title reveal" style="--d:.06s">
+        <span data-lang-ko>파도에 올라탈 <span class="grad-text">준비</span>가 됐다면.</span>
+        <span data-lang-en>Ready to <span class="grad-text">ride?</span></span>
+      </h2>
+    </div>
+
+    <div class="apply-grid">
+      <div class="reveal">
+        <ol class="steps">
+          <li>
+            <span class="step-num">01</span>
+            <div>
+              <div class="step-t"><span data-lang-ko>지원서 제출</span><span data-lang-en>Apply</span></div>
+              <div class="step-d"><span data-lang-ko>틱톡 ID와 연락처만 있으면 1분이면 끝납니다.</span><span data-lang-en>Your TikTok ID and a contact — one minute.</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <div>
+              <div class="step-t"><span data-lang-ko>오디션 · 미팅</span><span data-lang-en>Audition &amp; meeting</span></div>
+              <div class="step-d"><span data-lang-ko>3일 안에 연락드리고, 성수 스튜디오에서 20분 미팅을 진행합니다.</span><span data-lang-en>We reply within 3 days and meet you for 20 minutes at our Seongsu studio.</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <div>
+              <div class="step-t"><span data-lang-ko>계약 · 온보딩</span><span data-lang-en>Sign &amp; onboard</span></div>
+              <div class="step-d"><span data-lang-ko>방송 세팅, 콘텐츠 캘린더, 정산 계좌까지 2주 안에 끝냅니다.</span><span data-lang-en>Production setup, content calendar and payout account — done in two weeks.</span></div>
+            </div>
+          </li>
+        </ol>
+
+        <p class="apply-aside-note">
+          <span data-lang-ko><b>팔로워 0명도 환영합니다.</b> 지금 필요한 건 실력보다 꾸준함입니다. 브랜드·제휴 문의도 이 폼으로 받습니다.</span>
+          <span data-lang-en><b>Zero followers welcome.</b> Consistency beats talent here. Brand and partnership inquiries go through the same form.</span>
+        </p>
+
+        <div class="contact-card">
+          <div class="contact-row">
+            <span class="contact-k">EMAIL</span>
+            <a href="mailto:hello@jrwave.agency">hello@jrwave.agency</a>
+          </div>
+          <div class="contact-row">
+            <span class="contact-k">KAKAO</span>
+            <span>@jrwave</span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-k">STUDIO</span>
+            <span data-lang-ko>서울 성동구 성수이로 00, 4F</span><span data-lang-en>4F, Seongsui-ro, Seongdong-gu, Seoul</span>
+          </div>
+          <p class="contact-note">
+            <span data-lang-ko>평일 10:00–19:00 KST · 주말·공휴일은 다음 영업일 회신</span>
+            <span data-lang-en>Weekdays 10:00–19:00 KST · replies next business day</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="form-panel reveal" style="--d:.1s">
+        <div class="form-head">
+          <h3><span data-lang-ko>크리에이터 지원서</span><span data-lang-en>Creator application</span></h3>
+          <span class="status"><i></i><span data-lang-ko>모집 중</span><span data-lang-en>open</span></span>
+        </div>
+
+        <form id="applyForm" novalidate>
+          <div class="field">
+            <label for="fType"><span data-lang-ko>지원 유형</span><span data-lang-en>I am a</span><span class="req">*</span></label>
+            <select id="fType" name="type" required>
+              <option value="" data-ko="유형을 선택해 주세요" data-en="Select one" disabled selected></option>
+              <option value="live" data-ko="라이브 크리에이터 (버튜버·게임·토크)" data-en="Live creator (VTuber, gaming, talk)"></option>
+              <option value="commerce" data-ko="라이브 커머스 셀러" data-en="Live commerce seller"></option>
+              <option value="talent" data-ko="매니지먼트·기획 지망" data-en="Management / production"></option>
+              <option value="brand" data-ko="브랜드·제휴 문의" data-en="Brand / partnership"></option>
+            </select>
+            <span class="err-msg"><span data-lang-ko>유형을 선택해 주세요.</span><span data-lang-en>Please choose one.</span></span>
+          </div>
+
+          <div class="field-2">
+            <div class="field">
+              <label for="fId"><span data-lang-ko>틱톡 ID</span><span data-lang-en>TikTok ID</span><span class="req">*</span></label>
+              <input type="text" id="fId" name="tiktok" placeholder="@yourid" data-ph-ko="@yourid" data-ph-en="@yourid" required>
+              <span class="err-msg"><span data-lang-ko>틱톡 ID를 입력해 주세요.</span><span data-lang-en>Enter your TikTok ID.</span></span>
+            </div>
+            <div class="field">
+              <label for="fName"><span data-lang-ko>이름 / 활동명</span><span data-lang-en>Name</span><span class="req">*</span></label>
+              <input type="text" id="fName" name="name" placeholder="김제이" data-ph-ko="이름 또는 활동명" data-ph-en="Name or stage name" required>
+              <span class="err-msg"><span data-lang-ko>이름을 입력해 주세요.</span><span data-lang-en>Enter your name.</span></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="fContact"><span data-lang-ko>연락처</span><span data-lang-en>Contact</span><span class="req">*</span></label>
+            <input type="text" id="fContact" name="contact" placeholder="카카오톡 ID / 전화번호 / 이메일" data-ph-ko="카카오톡 ID / 전화번호 / 이메일" data-ph-en="KakaoTalk ID / phone / email" required>
+            <span class="err-msg"><span data-lang-ko>연락 가능한 곳을 적어 주세요.</span><span data-lang-en>Enter a contact we can reach.</span></span>
+          </div>
+
+          <div class="field">
+            <label for="fNote"><span data-lang-ko>한 줄 소개 <span style="color:var(--muted-2)">(선택)</span></span><span data-lang-en>About you <span style="color:var(--muted-2)">(optional)</span></span></label>
+            <textarea id="fNote" name="note" placeholder="어떤 방송을 하고 싶은지 자유롭게 적어 주세요." data-ph-ko="어떤 방송을 하고 싶은지 자유롭게 적어 주세요." data-ph-en="Tell us what you want to stream."></textarea>
+          </div>
+
+          <label class="check">
+            <input type="checkbox" id="fAgree" required>
+            <span class="box" aria-hidden="true"></span>
+            <span>
+              <span data-lang-ko>지원서 검토를 위한 개인정보 수집·이용에 동의합니다. (이름, 연락처, 틱톡 ID / 보관 6개월)</span>
+              <span data-lang-en>I agree to the collection and use of my details for this application (name, contact, TikTok ID / kept 6 months).</span>
+            </span>
+          </label>
+          <span class="err-msg" id="agreeErr" style="display:none;margin-top:-18px;margin-bottom:16px;color:#ff7ec0;font-size:11.5px">
+            <span data-lang-ko>동의가 필요합니다.</span><span data-lang-en>Please agree to continue.</span>
+          </span>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="submitBtn">
+              <span data-lang-ko>지원서 보내기</span><span data-lang-en>Send application</span>
+              <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5L13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <span class="form-hint">
+              <span data-lang-ko>제출 후 3일 안에 개별 연락드립니다.</span>
+              <span data-lang-en>We reply privately within 3 days.</span>
+            </span>
+          </div>
+        </form>
+
+        <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+          <div class="success-ring">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3><span data-lang-ko>지원서가 접수됐습니다.</span><span data-lang-en>Application received.</span></h3>
+          <p>
+            <span data-lang-ko>파도에 올라탈 준비 완료! 담당 매니저가 3일 안에 연락드릴게요. 아래 접수 번호를 저장해 두세요.</span>
+            <span data-lang-en>You're on the wave. A manager will reach out within 3 days — keep your reference number.</span>
+          </p>
+          <div class="ticket">
+            <div><span data-lang-ko>접수 번호</span><span data-lang-en>Reference</span><b class="code" id="ticketCode">—</b></div>
+            <div><span data-lang-ko>지원 유형</span><span data-lang-en>Type</span><b id="ticketType">—</b></div>
+            <div><span data-lang-ko>틱톡 ID</span><span data-lang-en>TikTok</span><b id="ticketId">—</b></div>
+          </div>
+          <button type="button" class="success-again" id="successAgain">
+            <span data-lang-ko>다른 지원서 작성하기</span><span data-lang-en>Write another application</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="JR.WAVE — home">
+          <img class="brand-mark" src="assets/jr-symbol.webp" alt="" width="1124" height="777" loading="lazy">
+          <span class="brand-type">JR<span class="dot">.</span>WAVE</span>
+        </a>
+        <p>
+          <span data-lang-ko>틱톡 라이브 크리에이터 에이전시. 서울 성수에서 세계로, 파도를 만들어 갑니다.</span>
+          <span data-lang-en>TikTok live creator agency. Making waves from Seongsu, Seoul to the world.</span>
+        </p>
+        <div class="footer-tag">JOIN. RISE.</div>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>CONTACT</h4>
+          <a href="mailto:hello@jrwave.agency">hello@jrwave.agency</a>
+          <a href="mailto:partners@jrwave.agency">partners@jrwave.agency</a>
+          <p><span data-lang-ko>서울 성동구 성수이로 00, 4F</span><span data-lang-en>4F, Seongsui-ro, Seongdong-gu, Seoul</span></p>
+        </div>
+        <div class="footer-col">
+          <h4>FOLLOW</h4>
+          <a href="#apply">TikTok</a>
+          <a href="#apply">Instagram</a>
+          <a href="#apply">YouTube</a>
+        </div>
+        <div class="footer-col">
+          <h4>SITEMAP</h4>
+          <a href="#about">About</a>
+          <a href="#creators">Creators</a>
+          <a href="#simulator">Simulator</a>
+          <a href="#apply">Apply</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-word" aria-hidden="true">JR.WAVE</div>
+
+    <div class="footer-bottom">
+      <span>© 2026 JR.WAVE. <span data-lang-ko>모든 권리 보유.</span><span data-lang-en>All rights reserved.</span></span>
+      <div class="legal">
+        <span data-lang-ko>대표 더즌 · 사업자등록번호 000-00-00000</span>
+        <span data-lang-en>CEO Dozen · Business Reg. 000-00-00000</span>
+        <a href="#apply"><span data-lang-ko>개인정보처리방침</span><span data-lang-en>Privacy</span></a>
+        <a href="#apply"><span data-lang-ko>이용약관</span><span data-lang-en>Terms</span></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
